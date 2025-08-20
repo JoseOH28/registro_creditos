@@ -1,0 +1,37 @@
+/* Básico, Bootstrap se encarga del estilo principal */
+body {
+  font-family: Arial, sans-serif;
+}
+
+canvas {
+  margin-top: 15px;
+}
+
+h1,
+h2 {
+  margin-top: 20px;
+}
+
+form input,
+form button {
+  margin: 5px;
+  padding: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table,
+th,
+td {
+  border: 1px solid #ccc;
+}
+
+th,
+td {
+  padding: 8px;
+  text-align: center;
+}
